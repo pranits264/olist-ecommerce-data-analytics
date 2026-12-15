@@ -1,16 +1,15 @@
-Power BI Dashboard
+# Power BI Dashboard
 
-This folder contains the Power BI dashboard developed for the Olist E-Commerce Data Analytics Project.
+## Olist E-Commerce Analytics Dashboard
 
-Dashboard Analysis
-- Sales and revenue performance
-- Order trends
-- Product category performance
-- Delivery performance
-- Customer behavior
-- Customer satisfaction
+The interactive Power BI dashboard analyzes sales performance,
+delivery operations, customer behavior and satisfaction.
 
-Tools Used
+### Dashboard File
+
+link : https://drive.google.com/file/d/14Dfnb4Zy-2XIAoSigs0Vc6nCCWtOvzAH/view?usp=sharing
+
+### Tools Used
 - Microsoft Power BI
 - DAX
 - Power Query
