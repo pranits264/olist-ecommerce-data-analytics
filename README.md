@@ -33,7 +33,7 @@ An end-to-end E-Commerce Data Analytics project focused on analyzing sales perfo
 - Python: Data cleaning, preprocessing, EDA, and analysis notebooks.
 - SQL: MySQL queries for business and operational analysis.
 - PowerBI: Dashboard documentation and download link.
-- Screenshots: Power BI dashboard visualizations.
+- Dashboard: Power BI dashboard visualizations.
 
 ## Power BI Dashboard
 The interactive 5-page Power BI dashboard analyzes sales performance, delivery operations, customer behavior, and customer satisfaction. The downloadable `.pbix` file is available in the `PowerBI` folder.
